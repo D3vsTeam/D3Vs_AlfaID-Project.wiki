@@ -1,0 +1,1 @@
+Nesta seção será apresentado os requisitos funcionais, não funcionais e restrições que o sistema apresentará.
