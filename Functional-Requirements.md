@@ -15,3 +15,4 @@ RF005 | listagem da vida útil do EPIs
 RF001 | Leitura de QRCode
 RF002 | Confirmação de recebimento de EPI
 RF003 | validação do CPF
+RF004 | Informações do Contrato
