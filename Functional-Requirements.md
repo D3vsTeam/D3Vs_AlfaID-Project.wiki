@@ -1,6 +1,6 @@
 ## Requisitos Funcionais do Sistema para Gestão
 
-  \#  | Requitos
+  \#  | Requisitos
 ----- | --------------------------
 RF001 | Cadastro de funcionários
 RF002 | Listagem de funcionários
@@ -10,7 +10,7 @@ RF005 | listagem da vida útil do EPIs
 
 ## Requisitos Funcionais do Sistema para Funcionários
 
-  \#  | Requitos
+  \#  | Requisitos
 ----- | --------
 RF001 | Leitura de QRCode
 RF002 | Confirmação de recebimento de EPI
