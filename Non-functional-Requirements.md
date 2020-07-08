@@ -1,4 +1,4 @@
-## Requisitos não funcionais para o Sistema de Gestão
+## Requisitos não funcionais para o Sistema de Gestão e Sistema do Trabalhador
 
 \#      | Nome                                        | Categoria
 ------- | ------------------------------------------- | ---------
