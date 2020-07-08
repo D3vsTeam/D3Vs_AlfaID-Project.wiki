@@ -1,4 +1,4 @@
-(teste)[Requirements]
+[teste](Requirements)
 
 Sistema será criado, pela equipe DEV, para atender uma demanda da empresa Alpha Engenharia, de acordo com o desafio/hackaton.
 
