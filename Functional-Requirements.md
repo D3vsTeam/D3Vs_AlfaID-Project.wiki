@@ -13,3 +13,4 @@ RF004 | Listagem de EPIs
 ----- | --------
 RF001 | Leitura de QRCode
 RF002 | Confirmação de recebimento de EPI
+RF003 | validação do CPF
