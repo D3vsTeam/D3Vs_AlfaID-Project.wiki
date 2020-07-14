@@ -6,7 +6,7 @@ Nossa principal ideia é a construção de dois aplicativos, um para acesso dos 
 ## Problema ❓
 O problema encontrado pela D3Vs na Alfa Engenharia,  é a forma que é efetuado o controle e gestão dos EPI's para seus funcionários, sendo de maneira não prática e tão pouco eficiente.
 
-## Objetivo
+## Objetivo 💡
 Automatizar o controle de entregas, vida útil e disponibilidade de EPI's.
 
 ## Público Alvo 🎯
