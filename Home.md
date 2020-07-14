@@ -10,7 +10,7 @@ O problema encontrado pela D3Vs na Alfa Engenharia,  é a forma que é efetuado 
 Automatizar o controle de entregas, vida útil e disponibilidade de EPI's.
 
 ## Público alvo
-Nosso público alvo são todos os funcionários da empresa que necessitam de seus EPI's, onde haverá entregas de forma prática e automatizada.
+Nosso público alvo são os funcionários e as empresas que necessitam de uma ferramenta que auxilie na entrega e gerenciamento de EPI's de uma forma pratica e eficiente.
 
 
 
