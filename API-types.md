@@ -1,21 +1,21 @@
-== Para listar operários ==
+**Para listar operários:**
+```
 - URL: [ENDEREÇO]/api/usuario
 - VERBO: GET
 - RETORNO:
-[
-	{
-		"nome": "string",
-		"area": "string",
-		"cpf": "string",
-		"senha": "string",
-		"tipoUsuario": inteiro, // 1 = GERENTE | 2 = OPERARIO
-		"id": inteiro
-	}
-]
+{
 
--------------------------------------------
+	"nome": "string",
+	"area": "string",
+	"cpf": "string",
+	"senha": "string",
+	"tipoUsuario": inteiro, // 1 = GERENTE | 2 = OPERARIO
+	"id": inteiro
+}
+```
 
-== Para cadastrar um usuário ==
+**Para cadastrar um usuário:**
+```
 - URL: [ENDEREÇO]/api/usuario
 - VERBO: POST
 - PARAMETRO DE ENVIO (CORPO):
@@ -26,10 +26,10 @@
 	"senha": "string",
 	"tipoUsuario": inteiro // 1 = GERENTE | 2 = OPERARIO
 }
+```
 
--------------------------------------------
-
-== Para fazer login ==
+**Para fazer login:**
+```
 - URL: [ENDEREÇO]/api/usuario/login
 - VERBO: GET
 - PARAMETRO PARA ENVIO (QUERY):
@@ -43,3 +43,4 @@
 	"tipoUsuario": inteiro, // 1 = GERENTE | 2 = OPERARIO,
 	"id": inteiro
 }
+```
