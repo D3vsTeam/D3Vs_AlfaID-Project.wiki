@@ -4,3 +4,4 @@
     * [Requisitos Não Funcionais](Non-functional-Requirements)
     * [Restrições](Restrictions)
 * [Tipos de entreda para API](API-types)
+* [Banco de dados do APP](Database)
