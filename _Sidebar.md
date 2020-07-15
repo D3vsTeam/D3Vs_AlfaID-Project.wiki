@@ -3,4 +3,4 @@
     * [Requisitos Funcionais](Functional-Requirements)
     * [Requisitos Não Funcionais](Non-functional-Requirements)
     * [Restrições](Restrictions)
-* [Tipos de API](API-types)
+* [Tipos de entreda para API](API-types)
