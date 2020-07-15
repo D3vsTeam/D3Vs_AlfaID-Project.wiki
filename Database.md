@@ -4,8 +4,10 @@
 
 **Funcionários:**
 1. Nome
-2. CPF
-3. PosseEpi
+2. Área
+3. CPF
+4. Senha
+5. PosseEpi
 - Data de entrega
 - Data de devolução
 - Visto/Confirmação
