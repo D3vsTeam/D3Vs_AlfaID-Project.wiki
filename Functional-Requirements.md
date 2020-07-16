@@ -13,8 +13,6 @@ RF005 | Listagem da vida útil do EPIs
   \#  | Requisitos
 ----- | --------
 RF001 | Leitura de QRCode
-RF002 | Cadastro do EPI
-RF003 | Lista de EPI's / Informações
-RF004 | Confirmação de recebimento de EPI
-RF005 | Validação do CPF
-RF006 | Informações do Contrato
+RF002 | Confirmação de recebimento de EPI
+RF003 | Validação do CPF
+RF004 | Informações do Contrato
