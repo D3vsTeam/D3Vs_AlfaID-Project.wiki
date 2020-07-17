@@ -2,11 +2,12 @@
 
   \#  | Requisitos
 ----- | --------------------------
-RF001 | Cadastro de funcionários
-RF002 | Listagem de funcionários
-RF003 | Cadastro de EPIs
-RF004 | Listagem de EPIs
-RF005 | Listagem da vida útil do EPIs
+RF001 | tipo
+RF002 | Cadastro de funcionários
+RF003 | Listagem de funcionários
+RF004 | Cadastro de EPIs
+RF005 | Listagem de EPIs
+RF007 | Listagem da vida útil do EPIs
 
 ## Requisitos Funcionais do Sistema para Funcionários
 
