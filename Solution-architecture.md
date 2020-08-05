@@ -1,1 +1,1 @@
-![arquitetura de soluçao](https://github.com/ItaloMedici/D3Vs_AlfaID-Project/blob/master/Arquitetura.png)
+![arquitetura de soluçao](https://github.com/ItaloMedici/D3Vs_AlfaID-Project/blob/master/Arquitetura%20(1).png)
