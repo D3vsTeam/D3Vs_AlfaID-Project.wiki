@@ -5,3 +5,4 @@
     * [Restrições](Restrictions)
 * [Tipos de entreda para API](API-types)
 * [Banco de dados do APP](Database)
+* [Arquitetura de solução](solution architecture)
